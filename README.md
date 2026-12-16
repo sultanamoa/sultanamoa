@@ -15,7 +15,6 @@
 | المشروع | الوصف |
 |---|---|
 | [Pi-hole-Arabic](https://github.com/sultanamoa/Pi-hole-Arabic) | واجهة عربية (RTL) لـ Pi-hole v6 بتصميم مستوحى من لوحات SOC، مع لوحة صحة النظام ومظاهر متعددة. **المشروع الرئيسي.** |
-| [log](https://github.com/sultanamoa/log) | سكربت Python للبحث في سجلات الوصول (access log) عن عناوين محددة. |
 | [PythonPasswGen](https://github.com/sultanamoa/PythonPasswGen) | مولّد كلمات مرور عشوائية بـ Python. |
 
 ## روابط
@@ -33,6 +32,5 @@
 Interested in cybersecurity, AI agents and automation, and practical programming. I build small open-source tools, mostly for Arabic-speaking users.
 
 - **[Pi-hole-Arabic](https://github.com/sultanamoa/Pi-hole-Arabic)** — Arabic (RTL) SOC-style UI overlay for Pi-hole v6 (main project)
-- **[log](https://github.com/sultanamoa/log)** — Python access-log search script
 - **[PythonPasswGen](https://github.com/sultanamoa/PythonPasswGen)** — random password generator
 - AICBOX: <https://www.aicbox.com/>
