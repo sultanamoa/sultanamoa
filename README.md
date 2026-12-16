@@ -48,8 +48,24 @@
 
 ## English
 
-Interested in cybersecurity, AI agents and automation, and practical programming. I build small open-source tools, mostly for Arabic-speaking users.
+Passionate about cybersecurity, artificial intelligence, and software development, with a particular focus on leveraging AI agents and intelligent automation to enhance operational efficiency and digital security.
 
-- **[Pi-hole-Arabic](https://github.com/sultanamoa/Pi-hole-Arabic)** — Arabic (RTL) SOC-style UI overlay for Pi-hole v6 (main project)
-- **[PythonPasswGen](https://github.com/sultanamoa/PythonPasswGen)** — random password generator
-- AICBOX: <https://www.aicbox.com/>
+Committed to developing practical, scalable, and sustainable open-source solutions that support the technology community and contribute to the advancement of Arabic digital content.
+
+### Areas of Interest & Development
+
+- **Cybersecurity:** Network security, log analysis, security monitoring, digital infrastructure protection, and DNS security.
+- **Artificial Intelligence:** AI agents, large language model integration, and AI-powered solutions.
+- **Automation & Integration:** Workflow automation, system integration, and API-driven solutions.
+- **Software Development:** Python, JavaScript, Node.js, HTML, CSS, Bash, and web application development.
+- **Open Source:** Building practical tools, software localization, and supporting the open-source community.
+- **IT Infrastructure:** Linux server administration, cloud computing, Docker containers, and system monitoring.
+
+### Featured Projects
+
+- [**Pi-hole-Arabic**](https://github.com/sultanamoa/Pi-hole-Arabic) — A modern Arabic (RTL) interface for Pi-hole v6, inspired by SOC and SIEM dashboards, featuring system monitoring and customizable themes.
+- [**PythonPasswGen**](https://github.com/sultanamoa/PythonPasswGen) — A cryptographically secure password generator built with Python.
+
+### Website
+
+[**AICBOX**](https://www.aicbox.com/) — A technology knowledge platform focused on cybersecurity, artificial intelligence, and technical education.
